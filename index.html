@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieBase - IMDB Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="goHome()">Movie<span class="highlight">Base</span></div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search movies...">
+                <i class="material-icons">search</i>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="active">Movies</a>
+                <a href="#">TV Shows</a>
+                <a href="#">Celebs</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- BROWSE VIEW -->
+        <section id="browse-view" class="view active">
+            <div class="controls">
+                <div class="filter-group">
+                    <label>Filter by Genre:</label>
+                    <select id="genreFilter">
+                        <option value="all">All Genres</option>
+                        <option value="Action">Action</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Crime">Crime</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort by:</label>
+                    <select id="sortFilter">
+                        <option value="rating_desc">Highest Rated</option>
+                        <option value="year_desc">Newest First</option>
+                        <option value="year_asc">Oldest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="movie-grid" id="movieGrid">
+                <!-- Movies will be injected here via JS -->
+            </div>
+        </section>
+
+        <!-- MOVIE DETAILS VIEW -->
+        <section id="movie-view" class="view">
+            <button class="back-btn" onclick="goHome()">← Back to Browse</button>
+            
+            <div id="movieDetailsContainer">
+                <!-- Details injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
